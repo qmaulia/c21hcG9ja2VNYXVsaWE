@@ -12,51 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Maulia =====
-[1]Maulia      |13:55:05 | 05-12-2026| login OK @qmauliaa | score=4080 rank=1530
-[1]Maulia      |13:55:05 | 05-12-2026| serverTime=2026-12-05T13:55:05.000Z local=2026-12-05T13:55:05.637Z
+[1]Maulia      |14:03:03 | 06-12-2026| login OK @qmauliaa | score=4180 rank=1429
+[1]Maulia      |14:03:03 | 06-12-2026| serverTime=2026-12-06T14:03:02.000Z local=2026-12-06T14:03:03.338Z
 --> [1]Maulia menjalankan: Claim Daily
-[1]Maulia      |13:55:07 | 05-12-2026| daily: OK +10 poin score=4090
---> [1]Maulia menjalankan: Auto All Tasks (9 pending)
-[1]Maulia      |13:55:08 | 05-12-2026| [1/9] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212438743364527
-[1]Maulia      |13:55:08 | 05-12-2026| delay 10s...
-[1]Maulia      |13:55:20 | 05-12-2026| [2/9] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212406518321167
-[1]Maulia      |13:55:20 | 05-12-2026| delay 10s...
-[1]Maulia      |13:55:31 | 05-12-2026| [3/9] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212567527954889
-[1]Maulia      |13:55:31 | 05-12-2026| delay 10s...
-[1]Maulia      |13:55:43 | 05-12-2026| [4/9] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212762232547560
-[1]Maulia      |13:55:43 | 05-12-2026| delay 10s...
-[1]Maulia      |13:55:58 | 05-12-2026| [5/9] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212877207998783
-[1]Maulia      |13:55:58 | 05-12-2026| delay 10s...
-[1]Maulia      |13:56:09 | 05-12-2026| [6/9] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212827789020135
-[1]Maulia      |13:56:09 | 05-12-2026| delay 10s...
-[1]Maulia      |13:56:21 | 05-12-2026| [7/9] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212842281398461
-[1]Maulia      |13:56:21 | 05-12-2026| delay 10s...
-[1]Maulia      |13:56:32 | 05-12-2026| [8/9] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129212953457393608
-[1]Maulia      |13:56:32 | 05-12-2026| delay 10s...
-[1]Maulia      |13:56:44 | 05-12-2026| [9/9] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/qmauliaa/status/2129213077367209661
-[1]Maulia      |13:56:44 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Maulia      |13:56:45 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/qmauliaa/status/2129213041018755373
+[1]Maulia      |14:03:04 | 06-12-2026| daily: OK +10 poin score=4190
+--> [1]Maulia menjalankan: Auto All Tasks (3 pending)
+[1]Maulia      |14:03:06 | 06-12-2026| [1/3] 4242165a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/qmauliaa/status/2129576959776906955
+[1]Maulia      |14:03:06 | 06-12-2026| delay 10s...
+[1]Maulia      |14:03:18 | 06-12-2026| [2/3] 90759784 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/qmauliaa/status/2129576970442060803
+[1]Maulia      |14:03:18 | 06-12-2026| delay 10s...
+[1]Maulia      |14:03:29 | 06-12-2026| [3/3] 0bf243ec (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212952906957033 | proof=https://x.com/qmauliaa/status/2129577041090691020
+[1]Maulia      |14:03:29 | 06-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Maulia      |14:03:30 | 06-12-2026| [1/1] 4242165a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4242165a-6908-4189-9190-8a50023632ba","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129529069570338 | proof=https://x.com/qmauliaa/status/2129577088792775112
 --> [1]Maulia menjalankan: Watch Anime
-[1]Maulia      |13:56:45 | 05-12-2026| watch: semua video sudah completed
+[1]Maulia      |14:03:31 | 06-12-2026| watch: semua video sudah completed
 --> [1]Maulia menjalankan: Read Article
-[1]Maulia      |13:56:46 | 05-12-2026| news: 38/38 artikel selesai dibaca
-[1]Maulia      |13:56:47 | 05-12-2026| mint eligibility: {"userId":"1636246922242449408","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@qmaulia","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Maulia      |13:56:47 | 05-12-2026| news: semua artikel sudah dibaca
+[1]Maulia      |14:03:31 | 06-12-2026| news: 38/38 artikel selesai dibaca
+[1]Maulia      |14:03:32 | 06-12-2026| mint eligibility: {"userId":"1636246922242449408","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@qmaulia","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Maulia      |14:03:32 | 06-12-2026| news: semua artikel sudah dibaca
 --> [1]Maulia menjalankan: Quiz Anime
 --> [1]Maulia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Maulia      |13:56:49 | 05-12-2026| music: kedua misi sudah tercapai, stop
-[1]Maulia      |13:56:49 | 05-12-2026| mission music-listens-10: sudah diklaim
-[1]Maulia      |13:56:49 | 05-12-2026| mission music-minutes-30: sudah diklaim
-[1]Maulia      |13:56:49 | 05-12-2026| mission anime-completed-3: sudah diklaim
+[1]Maulia      |14:03:33 | 06-12-2026| music: kedua misi sudah tercapai, stop
+[1]Maulia      |14:03:33 | 06-12-2026| mission music-listens-10: sudah diklaim
+[1]Maulia      |14:03:33 | 06-12-2026| mission music-minutes-30: sudah diklaim
+[1]Maulia      |14:03:33 | 06-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Maulia menjalankan: Claim Missions
-[1]Maulia      |13:56:49 | 05-12-2026| mission music-listens-10: sudah diklaim
-[1]Maulia      |13:56:49 | 05-12-2026| mission music-minutes-30: sudah diklaim
-[1]Maulia      |13:56:49 | 05-12-2026| mission anime-completed-3: sudah diklaim
+[1]Maulia      |14:03:34 | 06-12-2026| mission music-listens-10: sudah diklaim
+[1]Maulia      |14:03:34 | 06-12-2026| mission music-minutes-30: sudah diklaim
+[1]Maulia      |14:03:34 | 06-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Maulia menjalankan: Check Eligibility
 
 --- eligibility [1]Maulia ---
-  @qmauliaa | score=4080 rank=1530
-  tasks    [#######-------------] 5/14
+  @qmauliaa | score=4180 rank=1429
+  tasks    [#############-------] 5/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -67,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Maulia menjalankan: Read Manga
-[1]Maulia      |13:56:51 | 05-12-2026| manga: 0/13 chapter belum completed
+[1]Maulia      |14:03:36 | 06-12-2026| manga: 0/13 chapter belum completed
 --> [1]Maulia menjalankan: Get Gift
-[1]Maulia      |13:56:53 | 05-12-2026| gift: 3/12 belum diterima
-[1]Maulia      |13:56:54 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Maulia      |13:56:56 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Maulia      |13:56:59 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Maulia      |14:03:38 | 06-12-2026| gift: 3/12 belum diterima
+[1]Maulia      |14:03:39 | 06-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Maulia      |14:03:41 | 06-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Maulia      |14:03:44 | 06-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Maulia menjalankan: Setup Profile
-[1]Maulia      |13:57:01 | 05-12-2026| profile: bio="https://x.com/qmauliaa" fav=kagura rewardAt=1791681993
-[1]Maulia      |13:57:01 | 05-12-2026| profile: bonus sudah diklaim, skip
+[1]Maulia      |14:03:46 | 06-12-2026| profile: bio="https://x.com/qmauliaa" fav=kagura rewardAt=1791681993
+[1]Maulia      |14:03:46 | 06-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Maulia menjalankan: Bind Wallet
-[1]Maulia      |13:57:02 | 05-12-2026| wallet: sudah terikat AfUQ5dW177... (solana)
+[1]Maulia      |14:03:47 | 06-12-2026| wallet: sudah terikat AfUQ5dW177... (solana)
 
 == RINGKASAN ==
-- Maulia: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Maulia: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
