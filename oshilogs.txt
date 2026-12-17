@@ -12,32 +12,32 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Maulia =====
-[1]Maulia      |15:42:06 | 16-12-2026| login OK @qmauliaa | score=4630 rank=1016
-[1]Maulia      |15:42:06 | 16-12-2026| serverTime=2026-12-16T15:42:06.000Z local=2026-12-16T15:42:06.782Z
+[1]Maulia      |11:19:52 | 17-12-2026| login OK @qmauliaa | score=4640 rank=1014
+[1]Maulia      |11:19:52 | 17-12-2026| serverTime=2026-12-17T11:19:51.000Z local=2026-12-17T11:19:52.201Z
 --> [1]Maulia menjalankan: Claim Daily
-[1]Maulia      |15:42:07 | 16-12-2026| daily: OK +10 poin score=4640
+[1]Maulia      |11:19:53 | 17-12-2026| daily: sudah klaim (already=true) score=4640
 --> [1]Maulia menjalankan: Auto All Tasks (0 pending)
-[1]Maulia      |15:42:07 | 16-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Maulia      |11:19:53 | 17-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
 --> [1]Maulia menjalankan: Watch Anime
-[1]Maulia      |15:42:08 | 16-12-2026| watch: semua video sudah completed
+[1]Maulia      |11:19:53 | 17-12-2026| watch: semua video sudah completed
 --> [1]Maulia menjalankan: Read Article
-[1]Maulia      |15:42:09 | 16-12-2026| news: 38/38 artikel selesai dibaca
-[1]Maulia      |15:42:10 | 16-12-2026| mint eligibility: {"userId":"1636246922242449408","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@qmaulia","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Maulia      |15:42:10 | 16-12-2026| news: semua artikel sudah dibaca
+[1]Maulia      |11:19:55 | 17-12-2026| news: 38/38 artikel selesai dibaca
+[1]Maulia      |11:19:55 | 17-12-2026| mint eligibility: {"userId":"1636246922242449408","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@qmaulia","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Maulia      |11:19:55 | 17-12-2026| news: semua artikel sudah dibaca
 --> [1]Maulia menjalankan: Quiz Anime
 --> [1]Maulia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Maulia      |15:42:11 | 16-12-2026| music: kedua misi sudah tercapai, stop
-[1]Maulia      |15:42:12 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Maulia      |15:42:12 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Maulia      |15:42:12 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Maulia      |11:19:57 | 17-12-2026| music: kedua misi sudah tercapai, stop
+[1]Maulia      |11:19:57 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Maulia      |11:19:57 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Maulia      |11:19:57 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Maulia menjalankan: Claim Missions
-[1]Maulia      |15:42:12 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Maulia      |15:42:12 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Maulia      |15:42:12 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Maulia      |11:19:57 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Maulia      |11:19:57 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Maulia      |11:19:57 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Maulia menjalankan: Check Eligibility
 
 --- eligibility [1]Maulia ---
-  @qmauliaa | score=4630 rank=1016
+  @qmauliaa | score=4640 rank=1014
   tasks    [####################] 2/2
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -49,17 +49,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Maulia menjalankan: Read Manga
-[1]Maulia      |15:42:14 | 16-12-2026| manga: 0/13 chapter belum completed
+[1]Maulia      |11:19:59 | 17-12-2026| manga: 0/13 chapter belum completed
 --> [1]Maulia menjalankan: Get Gift
-[1]Maulia      |15:42:15 | 16-12-2026| gift: 3/12 belum diterima
-[1]Maulia      |15:42:16 | 16-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Maulia      |15:42:18 | 16-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Maulia      |15:42:21 | 16-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Maulia      |11:20:01 | 17-12-2026| gift: 3/12 belum diterima
+[1]Maulia      |11:20:02 | 17-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Maulia      |11:20:04 | 17-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Maulia      |11:20:07 | 17-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Maulia menjalankan: Setup Profile
-[1]Maulia      |15:42:25 | 16-12-2026| profile: bio="https://x.com/qmauliaa" fav=kagura rewardAt=1791681993
-[1]Maulia      |15:42:25 | 16-12-2026| profile: bonus sudah diklaim, skip
+[1]Maulia      |11:20:09 | 17-12-2026| profile: bio="https://x.com/qmauliaa" fav=kagura rewardAt=1791681993
+[1]Maulia      |11:20:09 | 17-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Maulia menjalankan: Bind Wallet
-[1]Maulia      |15:42:25 | 16-12-2026| wallet: sudah terikat AfUQ5dW177... (solana)
+[1]Maulia      |11:20:10 | 17-12-2026| wallet: sudah terikat AfUQ5dW177... (solana)
 
 == RINGKASAN ==
-- Maulia: daily=claimed | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Maulia: daily=already | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
